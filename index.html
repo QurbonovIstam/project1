@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edmonds-Karp Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Алгоритм Эдмондса-Карпа</h1>
+
+        <div class="controls">
+
+            <label>Введите рёбра графа:</label>
+
+            <textarea id="graphInput" rows="10">
+0 1 16
+0 2 13
+1 2 10
+1 3 12
+2 1 4
+2 4 14
+3 2 9
+3 5 20
+4 3 7
+4 5 4
+            </textarea>
+
+            <div class="inputs">
+                <div>
+                    <label>Источник:</label>
+                    <input type="number" id="source" value="0">
+                </div>
+
+                <div>
+                    <label>Сток:</label>
+                    <input type="number" id="sink" value="5">
+                </div>
+            </div>
+
+            <button id="runButton">
+                Запустить алгоритм
+            </button>
+
+        </div>
+
+        <div class="result">
+            <h2>
+                Максимальный поток:
+                <span id="maxFlow">0</span>
+            </h2>
+        </div>
+
+        <canvas id="graphCanvas" width="900" height="600"></canvas>
+
+        <div class="log">
+            <h2>Лог работы алгоритма</h2>
+
+            <div id="logOutput"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
